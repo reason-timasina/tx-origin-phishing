@@ -1,0 +1,23 @@
+{
+  "name": "tx-origin-phishing",
+  "version": "1.0.0",
+  "description": "Why tx.origin must never be used for authorization in Solidity: a vulnerable wallet, the attack, and the msg.sender fix, with Hardhat tests.",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile"
+  },
+  "keywords": [
+    "solidity",
+    "security",
+    "tx.origin",
+    "smart-contract-security",
+    "hardhat"
+  ],
+  "author": "Reason Timasina",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.30.0",
+    "solc": "^0.8.24"
+  }
+}
